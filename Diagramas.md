@@ -2,7 +2,7 @@ Welcome to the ISWElectiva110202-3 wiki!
 
 # **ARBOL DE UTILIDAD**
 
-![imagen](https://github.com/user-attachments/assets/db66c2c2-c276-4d20-8aff-9c270ed2918a)
+![Arbol_utilidad](https://github.com/user-attachments/assets/3053c34a-7ac5-4924-b639-ab65add56e03)
 
 
 # **MOCKUPS**
