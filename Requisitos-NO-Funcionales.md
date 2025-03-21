@@ -14,7 +14,7 @@
 **RNF-006: **Las solicitudes y reclamos deben guardarse en un estado de persistencia para guardar datos y recuperarlos incluso después de que la aplicación se cierre o el sistema se reinicie.
 
 # **4. Usabilidad**
-## **RNF-007:** Los usuarios deben recibir notificaciones en tiempo real sobre cambios en sus solicitudes o reclamos.
+**RNF-007:** Los usuarios deben recibir notificaciones en tiempo real sobre cambios en sus solicitudes o reclamos.
 
 **RNF-008:** La aplicación debe proporcionar una interfaz gráfica simple y fácil de usar, con menús y botones claramente etiquetados para que un usuario sin experiencia previa pueda navegar sin necesidad de entrenamiento.
 
