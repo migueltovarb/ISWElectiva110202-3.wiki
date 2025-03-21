@@ -1,10 +1,11 @@
 # **1. Seguridad**
-RNF-001: El acceso a los datos personales debe estar restringido mediante roles y permisos adecuados
-RNF-002: Las contraseñas deben cumplir con estándares de seguridad, incluyendo longitud mínima, caracteres especiales y mayúsculas/minúsculas
+RNF-001: El acceso a los datos personales debe estar restringido mediante roles y permisos adecuados.
+
+RNF-002: Las contraseñas deben cumplir con estándares de seguridad, incluyendo longitud mínima, caracteres especiales y mayúsculas/minúsculas.
 
 # **2. Rendimiento y Escalabilidad**
-	RNF-003: El tiempo de respuesta de las operaciones críticas (inicio de sesión, creación de solicitudes/reclamos) no debe superar los 3 segundos en condiciones normales de carga
-	RNF-004: El sistema debe ser capaz de manejar al menos 100 usuarios concurrentes sin degradación del rendimiento
+RNF-003: El tiempo de respuesta de las operaciones críticas (inicio de sesión, creación de solicitudes/reclamos) no debe superar los 3 segundos en condiciones normales de carga.
+RNF-004: El sistema debe ser capaz de manejar al menos 100 usuarios concurrentes sin degradación del rendimiento.
 
 # **3. Disponibilidad y Fiabilidad**
 	RNF-005: El sistema debe garantizar una disponibilidad del 100%, salvo en periodos de mantenimiento programado
