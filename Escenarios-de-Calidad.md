@@ -1,6 +1,6 @@
-1. Seguridad
+# **1. Seguridad**
 
-EC-001: El acceso a los datos personales debe estar restringido mediante roles y permisos adecuados
+**EC-001:** El acceso a los datos personales debe estar restringido mediante roles y permisos adecuados
 
 Escenario:
 
@@ -16,7 +16,7 @@ Escenario:
 
 • Medida de respuesta: El intento de acceso no autorizado debe ser bloqueado en menos de 1 segundo y registrado en los logs de eventos del sistema.
 
-EC -002: Las contraseñas deben cumplir con estándares de seguridad
+**EC -002:** Las contraseñas deben cumplir con estándares de seguridad
 
 Escenario:
 
@@ -32,9 +32,9 @@ Escenario:
 
 • Medida de respuesta: La contraseña debe ser validada y los errores deben mostrarse en menos de 1 segundo.
 
-2. Rendimiento y Escalabilidad
+# **2. Rendimiento y Escalabilidad**
 
-EC -003: El tiempo de respuesta de operaciones críticas no debe superar los 3 segundos
+**EC -003:** El tiempo de respuesta de operaciones críticas no debe superar los 3 segundos
 
 Escenario:
 
@@ -50,7 +50,7 @@ Escenario:
 
 • Medida de respuesta: El tiempo total de respuesta no debe superar los 3 
 
-EC -004: El sistema debe manejar al menos 100 usuarios concurrentes sin degradación del rendimiento
+**EC -004**: El sistema debe manejar al menos 100 usuarios concurrentes sin degradación del rendimiento
 
 Escenario:
 
@@ -66,9 +66,9 @@ Escenario:
 
 • Medida de respuesta: El tiempo de respuesta de operaciones críticas sigue siendo menor a 3 segundos.
 
-3. Disponibilidad y Fiabilidad
+# **3. Disponibilidad y Fiabilidad**
 
-EC -005: El sistema debe garantizar disponibilidad del 100% salvo en mantenimiento programado
+**EC -005:** El sistema debe garantizar disponibilidad del 100% salvo en mantenimiento programado
 
 Escenario:
 
@@ -84,7 +84,7 @@ Escenario:
 
 • Medida de respuesta: No se reportan tiempos de inactividad no programados 
 
-EC -006: Las solicitudes y reclamos deben persistir después de un reinicio
+**EC -006:** Las solicitudes y reclamos deben persistir después de un reinicio
 
 Escenario:
 
@@ -100,9 +100,9 @@ Escenario:
 
 • Medida de respuesta: No debe haber pérdida de datos y los datos deben de recuperarse
 
-4. Usabilidad
+# **4. Usabilidad**
 
-EC-007: Notificaciones en tiempo real sobre cambios en solicitudes o reclamos
+**EC-007**: Notificaciones en tiempo real sobre cambios en solicitudes o reclamos
 
 Escenario:
 
@@ -118,7 +118,7 @@ Escenario:
 
 • Medida de respuesta: La notificación debe ser enviada en menos de 2 segundos después del cambio de estado.
 
-EC -008: Interfaz gráfica simple y fácil de usar
+**EC -008:** Interfaz gráfica simple y fácil de usar
 
 Escenario:
 
@@ -134,9 +134,9 @@ Escenario:
 
 • Medida de respuesta: Los usuarios nuevos pueden realizar la acción sin asistencia 
 
-5. Compatibilidad
+# **5. Compatibilidad**
 
-EC -009: Compatibilidad con navegadores más usados
+**EC -009**: Compatibilidad con navegadores más usados
 
 Escenario:
 
@@ -152,7 +152,7 @@ Escenario:
 
 • Medida de respuesta: La aplicación debe pasar pruebas de compatibilidad en la mayoría de casos posibles
 
-EC -010: Aceptación de archivos adjuntos en formatos estándar
+**EC -010**: Aceptación de archivos adjuntos en formatos estándar
 
 Escenario:
 
@@ -170,7 +170,7 @@ Escenario:
 
 6. Mantenimiento y Actualización
 
-EC -011: Registro de logs de operaciones críticas
+**EC -011**: Registro de logs de operaciones críticas
 
 Escenario:
 
