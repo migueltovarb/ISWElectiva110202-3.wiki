@@ -27,3 +27,8 @@ https://makaklauz.storiesonboard.com/storymap/reclamos-y-solicitudes
 
 # **Diagrama Funcional**
 ![diagrama_funcional](https://github.com/user-attachments/assets/bf413b09-de98-4e78-b1f5-33d5790ebbf1)
+
+
+# **Diagrama de Despliegue**
+![diagrama_despliegue](https://github.com/user-attachments/assets/d04d33a3-6f43-43d4-ac91-8788e7ab5010)
+
