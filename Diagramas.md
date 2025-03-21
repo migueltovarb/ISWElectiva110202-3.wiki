@@ -12,3 +12,14 @@ https://www.figma.com/design/81y6PKfdBV5RcBV5HtDRJW/Untitled?node-id=0-1&p=f&t=e
 # **USER STORY MAPPING**
 
 https://makaklauz.storiesonboard.com/storymap/reclamos-y-solicitudes
+
+**# Diagrama de Desarrollo**
+![Diagrama de Desarrollo - Diagrama de Clases](https://github.com/user-attachments/assets/ef6366dc-69d2-4359-9196-a91cc9a9db5a)
+
+
+**# Diagrama de Informacion**
+![Diagrama de Informacion](https://github.com/user-attachments/assets/9fc6d366-59ff-4f4c-a139-fa305dfd4703)
+
+
+**# Diagrama de Contexto**
+![Diagrama de Contexto](https://github.com/user-attachments/assets/ecb2d41a-5339-423d-b264-8515ac4ed335)
