@@ -23,3 +23,7 @@ https://makaklauz.storiesonboard.com/storymap/reclamos-y-solicitudes
 
 # **Diagrama de Contexto**
 ![Diagrama de Contexto](https://github.com/user-attachments/assets/ecb2d41a-5339-423d-b264-8515ac4ed335)
+
+
+# **Diagrama Funcional**
+![diagrama_funcional](https://github.com/user-attachments/assets/bf413b09-de98-4e78-b1f5-33d5790ebbf1)
