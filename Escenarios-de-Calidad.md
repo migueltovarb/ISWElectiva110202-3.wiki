@@ -1,303 +1,190 @@
-# Seguridad
+1. Seguridad
+
+EC-001: El acceso a los datos personales debe estar restringido mediante roles y permisos adecuados
+
 Escenario:
 
-• Fuente: Un atacante externo.
+• Fuente: Un usuario no autorizado 
 
-• Estímulo: Intenta acceder sin autorización a información confidencial.
+• Estímulo: Intento de acceso a datos restringidos dentro de la aplicación.
 
-• Artefacto: Sistema de autenticación y autorización.
+• Artefacto: Módulo de autenticación y autorización.
 
-• Entorno: El sistema está en producción con usuarios legítimos activos.
+• Entorno: Aplicación en ejecución en un entorno normal de uso.
 
-• Respuesta: Se detecta el intento y se bloquea el acceso.
+• Respuesta: Se deniega el acceso y se registra el intento en los logs de seguridad.
 
-• Medida de respuesta: Intento registrado en los logs, cuenta bloqueada después de 3 intentos fallidos, notificación enviada al administrador.
+• Medida de respuesta: El intento de acceso no autorizado debe ser bloqueado en menos de 1 segundo y registrado en los logs de eventos del sistema.
 
+EC -002: Las contraseñas deben cumplir con estándares de seguridad
 
-
-# Rendimiento
 Escenario:
 
-• Fuente: Un usuario legítimo.
+• Fuente: Un usuario creando o cambiando su contraseña.
 
-• Estímulo: Envía una solicitud para consultar un reporte.
+• Estímulo: Ingreso de una contraseña no segura.
 
-• Artefacto: Servicio de generación de reportes.
+• Artefacto: Módulo de autenticación.
 
-• Entorno: El sistema está en uso con 1000 usuarios simultáneos.
+• Entorno: Durante el proceso de registro o cambio de contraseña.
 
-• Respuesta: El sistema procesa la solicitud y entrega el reporte.
+• Respuesta: Se muestra un mensaje de error indicando los requisitos de seguridad que no se cumplen.
 
-• Medida de respuesta: El reporte se entrega en menos de 2 segundos.
+• Medida de respuesta: La contraseña debe ser validada y los errores deben mostrarse en menos de 1 segundo.
 
+2. Rendimiento y Escalabilidad
 
+EC -003: El tiempo de respuesta de operaciones críticas no debe superar los 3 segundos
 
-# Escalabilidad
 Escenario:
 
-• Fuente: Crecimiento en la cantidad de usuarios.
+• Fuente: Un usuario autenticado.
 
-• Estímulo: El número de usuarios simultáneos aumenta de 1000 a 10000.
+• Estímulo: El usuario realiza una operación crítica (inicio de sesión, creación de solicitudes o reclamos).
 
-• Artefacto: Servidores de aplicación y base de datos.
-
-• Entorno: Sistema en producción.
-
-• Respuesta: Se agregan instancias adicionales automáticamente.
-
-• Medida de respuesta: No hay degradación del tiempo de respuesta (>95% de las solicitudes responden en menos de 2s).
-
-
-
-# Disponibilidad
-Escenario:
-
-• Fuente: Un fallo en un servidor.
-
-• Estímulo: Un nodo de la aplicación deja de responder.
-
-• Artefacto: Sistema de balanceo de carga.
-
-• Entorno: Producción con usuarios activos.
-
-• Respuesta: El tráfico se redirige a otro nodo automáticamente.
-
-• Medida de respuesta: La interrupción es menor a 1 segundo.
-
-
-
-# Usabilidad
-Escenario:
-
-• Fuente: Un usuario nuevo.
-
-• Estímulo: Intenta realizar una tarea sin capacitación previa.
-
-• Artefacto: Interfaz de usuario.
-
-• Entorno: Primera vez que usa la aplicación.
-
-• Respuesta: Completa la tarea con éxito.
-
-• Medida de respuesta: El usuario logra la tarea en menos de 3 minutos sin ayuda externa.
-
-
-
-# Compatibilidad
-Escenario:
-
-• Fuente: Un usuario con un navegador desactualizado.
-
-• Estímulo: Accede a la aplicación con Internet Explorer 11.
-
-• Artefacto: Aplicación web.
-
-• Entorno: Sistema en producción.
-
-• Respuesta: La aplicación se adapta o muestra un mensaje de actualización.
-
-• Medida de respuesta: 100% de las funciones críticas son accesibles o se sugiere una alternativa.
-
-
-
-# Mantenibilidad
-Escenario:
-
-• Fuente: Un desarrollador del equipo.
-
-• Estímulo: Realiza un cambio en el código.
-
-• Artefacto: Código fuente del backend.
-
-• Entorno: Entorno de desarrollo.
-
-• Respuesta: El cambio se implementa sin afectar otras partes del sistema.
-
-• Medida de respuesta: Menos de 2 horas de esfuerzo y menos de 3 pruebas fallidas.
-
-
-
-# Auditoría y Registro
-Escenario:
-
-• Fuente: Un auditor interno.
-
-• Estímulo: Revisa los registros de acceso de usuarios.
-
-• Artefacto: Sistema de logs.
-
-• Entorno: Periodo de revisión de seguridad.
-
-• Respuesta: Los registros están disponibles, organizados y protegidos.
-
-• Medida de respuesta: Acceso a los últimos 12 meses de logs en menos de 5 segundos.
-
-
-
-# Accesibilidad
-Escenario:
-
-• Fuente: Un usuario con discapacidad visual.
-
-• Estímulo: Usa un lector de pantalla para navegar.
-
-• Artefacto: Interfaz de usuario.
-
-• Entorno: Navegador web con lector de pantalla activado.
-
-• Respuesta: La aplicación se adapta correctamente.
-
-• Medida de respuesta: Todas las funciones críticas son accesibles mediante comandos de voz o teclado.
-
-
-
-# Localización e Internacionalización
-Escenario:
-
-• Fuente: Un usuario en Japón.
-
-• Estímulo: Intenta cambiar el idioma de la aplicación a japonés.
-
-• Artefacto: Interfaz de usuario y sistema de localización.
-
-• Entorno: Aplicación web en producción.
-
-• Respuesta: La interfaz cambia al japonés sin reiniciar la sesión.
-
-• Medida de respuesta: 100% de los textos se traducen correctamente en menos de 1 segundo.
-
-
-
-# Portabilidad
-Escenario:
-
-• Fuente: Un equipo de TI.
-
-• Estímulo: Desean migrar la aplicación de AWS a Azure.
-
-• Artefacto: Infraestructura en la nube.
-
-• Entorno: Periodo de prueba antes de la migración.
-
-• Respuesta: La aplicación se despliega sin cambios en el código.
-
-• Medida de respuesta: Migración completada en menos de 2 días sin interrupciones.
-
-
-
-# Legalidad y Cumplimiento
-Escenario:
-
-• Fuente: Un regulador financiero.
-
-• Estímulo: Solicita una auditoría de privacidad conforme a GDPR.
-
-• Artefacto: Módulo de gestión de datos personales.
-
-• Entorno: Inspección regulatoria.
-
-• Respuesta: Se generan y presentan los reportes de cumplimiento.
-
-• Medida de respuesta: 100% de los datos personales rastreables y eliminables en menos de 24 horas.
-
-
-
-# Confiabilidad
-Escenario:
-
-• Fuente: Un usuario.
-
-• Estímulo: Envía una solicitud de compra.
-
-• Artefacto: Módulo de procesamiento de pedidos.
+• Artefacto: Servidor de la aplicación y base de datos.
 
 • Entorno: Carga normal de usuarios.
 
-• Respuesta: La orden se procesa sin fallos.
+• Respuesta: La operación se ejecuta y se muestra el resultado.
 
-• Medida de respuesta: 99.99% de transacciones completadas sin errores en un mes.
+• Medida de respuesta: El tiempo total de respuesta no debe superar los 3 
 
+EC -004: El sistema debe manejar al menos 100 usuarios concurrentes sin degradación del rendimiento
 
-
-# Eficiencia Energética
 Escenario:
 
-• Fuente: Un administrador de servidores.
+• Fuente: Múltiples usuarios concurrentes.
 
-• Estímulo: Analiza el consumo energético del sistema.
+• Estímulo: 100 usuarios inician sesión y realizan solicitudes simultáneamente.
 
-• Artefacto: Infraestructura de servidores.
+• Artefacto: Servidor y base de datos.
 
-• Entorno: Horas de baja demanda.
+• Entorno: Condiciones de carga máxima simulada.
 
-• Respuesta: El sistema reduce el uso de recursos automáticamente.
+• Respuesta: La aplicación sigue funcionando sin degradación notable.
 
-• Medida de respuesta: Disminución del 30% en consumo energético en periodos de inactividad.
+• Medida de respuesta: El tiempo de respuesta de operaciones críticas sigue siendo menor a 3 segundos.
 
+3. Disponibilidad y Fiabilidad
 
+EC -005: El sistema debe garantizar disponibilidad del 100% salvo en mantenimiento programado
 
-# Extensibilidad
 Escenario:
 
-• Fuente: Un desarrollador.
+• Fuente: Un usuario accediendo a la aplicación.
 
-• Estímulo: Agrega una nueva funcionalidad al sistema.
+• Estímulo: Intento de acceso al sistema fuera del periodo de mantenimiento.
 
-• Artefacto: Código del backend.
+• Artefacto: Infraestructura del sistema 
 
-• Entorno: Entorno de desarrollo.
+• Entorno: Condiciones normales de operación.
 
-• Respuesta: La nueva funcionalidad se integra sin afectar el sistema existente.
+• Respuesta: El usuario accede correctamente sin errores.
 
-• Medida de respuesta: Implementación en menos de 5 días y sin más de 5 pruebas fallidas.
+• Medida de respuesta: No se reportan tiempos de inactividad no programados 
 
+EC -006: Las solicitudes y reclamos deben persistir después de un reinicio
 
-
-# Interoperabilidad
 Escenario:
 
-• Fuente: Un cliente corporativo.
+• Fuente: Un usuario autenticado.
 
-• Estímulo: Desea conectar su ERP con la aplicación.
+• Estímulo: Reinicio del servidor mientras hay solicitudes o reclamos en la base de datos.
 
-• Artefacto: API del sistema.
+• Artefacto: Sistema de almacenamiento de datos.
 
-• Entorno: Entorno de producción.
+• Entorno: Después de un reinicio del sistema.
 
-• Respuesta: El ERP se integra exitosamente a través de la API.
+• Respuesta: Los datos de solicitudes y reclamos siguen estando accesibles para el usuario.
 
-• Medida de respuesta: 100% de las funciones clave disponibles en la API REST.
+• Medida de respuesta: No debe haber pérdida de datos y los datos deben de recuperarse
 
+4. Usabilidad
 
+EC-007: Notificaciones en tiempo real sobre cambios en solicitudes o reclamos
 
-# Experiencia del Usuario (UX)
 Escenario:
 
-• Fuente: Un usuario nuevo.
+• Fuente: Un usuario autenticado.
 
-• Estímulo: Realiza su primera compra en la aplicación.
+• Estímulo: Cambio en el estado de una solicitud/reclamo.
+
+• Artefacto: Sistema de notificaciones en tiempo real.
+
+• Entorno: Aplicación en ejecución con conexión estable.
+
+• Respuesta: Se envía una notificación en la interfaz.
+
+• Medida de respuesta: La notificación debe ser enviada en menos de 2 segundos después del cambio de estado.
+
+EC -008: Interfaz gráfica simple y fácil de usar
+
+Escenario:
+
+• Fuente: Un usuario nuevo sin experiencia previa en la aplicación.
+
+• Estímulo: El usuario intenta realizar una acción básica como crear una solicitud.
 
 • Artefacto: Interfaz de usuario.
 
-• Entorno: Aplicación móvil en producción.
+• Entorno: Uso normal de la aplicación en dispositivos estándar.
 
-• Respuesta: Completa la compra sin errores ni confusión.
+• Respuesta: El usuario puede completar la tarea sin necesidad de instrucciones adicionales.
 
-• Medida de respuesta: Más del 90% de los usuarios nuevos completan el proceso en menos de 3 minutos.
+• Medida de respuesta: Los usuarios nuevos pueden realizar la acción sin asistencia 
 
+5. Compatibilidad
 
+EC -009: Compatibilidad con navegadores más usados
 
-# Tiempo de Recuperación Ante Fallos
 Escenario:
 
-• Fuente: El sistema de monitoreo.
+• Fuente: Un usuario accediendo desde diferentes navegadores (Chrome, Firefox, Edge, Safari).
 
-• Estímulo: Detecta un fallo en la base de datos.
+• Estímulo: Intento de cargar la aplicación en un navegador soportado.
 
-• Artefacto: Módulo de recuperación de desastres.
+• Artefacto: Aplicación web y su compatibilidad con navegadores.
 
-• Entorno: Producción con usuarios activos.
+• Entorno: Diferentes dispositivos y versiones de navegadores.
 
-• Respuesta: Se activa un respaldo y el sistema vuelve a funcionar.
+• Respuesta: La aplicación se muestra y funciona correctamente sin errores visuales o de funcionalidad.
 
-• Medida de respuesta: Recuperación completada en menos de 5 minutos sin pérdida de datos.
+• Medida de respuesta: La aplicación debe pasar pruebas de compatibilidad en la mayoría de casos posibles
+
+EC -010: Aceptación de archivos adjuntos en formatos estándar
+
+Escenario:
+
+• Fuente: Un usuario intentando adjuntar un archivo a una solicitud.
+
+• Estímulo: Subida de un archivo en formato PDF, JPG, PNG o DOCX.
+
+• Artefacto: Módulo de gestión de archivos adjuntos.
+
+• Entorno: Aplicación en ejecución con una conexión de internet estable.
+
+• Respuesta: El archivo es validado y almacenado sin errores.
+
+• Medida de respuesta: La carga de archivos debe completarse en menos de 5 segundos en el 95% de los casos.
+
+6. Mantenimiento y Actualización
+
+EC -011: Registro de logs de operaciones críticas
+
+Escenario:
+
+• Fuente: Un usuario autenticado realizando una operación crítica (inicio de sesión, eliminación de cuenta, adjuntar documentos).
+
+• Estímulo: Ejecución de una operación crítica en la aplicación.
+
+• Artefacto: Módulo de gestión de logs.
+
+• Entorno: Aplicación en ejecución en condiciones normales.
+
+• Respuesta: Se genera un registro en los logs con la información relevante (usuario, acción, fecha y hora).
+
+• Medida de respuesta: El log debe registrarse en menos de 1 segundo después de la acción y debe poder ser consultado cuando sea necesario.
+
+
+
