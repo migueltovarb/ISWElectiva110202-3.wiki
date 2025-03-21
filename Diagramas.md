@@ -14,7 +14,7 @@ https://www.figma.com/design/81y6PKfdBV5RcBV5HtDRJW/Untitled?node-id=0-1&p=f&t=e
 https://makaklauz.storiesonboard.com/storymap/reclamos-y-solicitudes
 
 # **Diagrama de Desarrollo**
-![Diagrama de Desarrollo - Diagrama de Clases](https://github.com/user-attachments/assets/ef6366dc-69d2-4359-9196-a91cc9a9db5a)
+![Diagrama de Desarrollo - Diagrama de Clases](https://github.com/user-attachments/assets/e387915c-c9dc-497e-a6b5-1accf2932d7f)
 
 
 # **Diagrama de Informacion**
