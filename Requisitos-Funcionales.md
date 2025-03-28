@@ -8,15 +8,15 @@ Los Requisiton Funcionales de "Resolution" serian los siguientes:
 
 4. [Inicio de Sesión con Correo](https://github.com/migueltovarb/ISWElectiva110202-3/issues/4)
 
-5. Inicio de Sesión con Redes Sociales
+5. [Inicio de Sesión con Redes Sociales](https://github.com/migueltovarb/ISWElectiva110202-3/issues/5)
 
-6. Autenticación de Inicio de Sesión
+6. [Autenticación de Inicio de Sesión](https://github.com/migueltovarb/ISWElectiva110202-3/issues/6)
 
-7. Recuperación de Contraseña
+7. [Recuperación de Contraseña](https://github.com/migueltovarb/ISWElectiva110202-3/issues/7)
 
-8. Cancelar Registro
+8. [Cancelar Registro](https://github.com/migueltovarb/ISWElectiva110202-3/issues/8)
 
-9. Cerrar Sesión
+9. [Cerrar Sesión](https://github.com/migueltovarb/ISWElectiva110202-3/issues/9)
 
 10. Creación de Perfil
 
