@@ -1,12 +1,12 @@
 Los Requisiton Funcionales de "Resolution" serian los siguientes:
 
-1. Registro de Usuario con Correo
+1. [Registro de Usuario con Correo](https://github.com/migueltovarb/ISWElectiva110202-3/issues/1)
 
-2. Registro de Usuario con Redes Sociales
+2. [Registro de Usuario con Redes Sociales](https://github.com/migueltovarb/ISWElectiva110202-3/issues/2)
 
-3. Autenticación de Registro
+3. [Autenticación de Registro](https://github.com/migueltovarb/ISWElectiva110202-3/issues/3)
 
-4. Inicio de Sesión con Correo
+4. [Inicio de Sesión con Correo](https://github.com/migueltovarb/ISWElectiva110202-3/issues/4)
 
 5. Inicio de Sesión con Redes Sociales
 
