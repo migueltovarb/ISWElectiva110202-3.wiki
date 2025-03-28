@@ -1,87 +1,89 @@
-1.Registro de Usuario con Correo
+Los Requisiton Funcionales de "Resolution" serian los siguientes:
 
-2.Registro de Usuario con Redes Sociales
+1. Registro de Usuario con Correo
 
-3.Autenticación de Registro
+2. Registro de Usuario con Redes Sociales
 
-4.Inicio de Sesión con Correo
+3. Autenticación de Registro
 
-5.Inicio de Sesión con Redes Sociales
+4. Inicio de Sesión con Correo
 
-6.Autenticación de Inicio de Sesión
+5. Inicio de Sesión con Redes Sociales
 
-7.Recuperación de Contraseña
+6. Autenticación de Inicio de Sesión
 
-8.Cancelar Registro
+7. Recuperación de Contraseña
 
-9.Cerrar Sesión
+8. Cancelar Registro
 
-10.Creación de Perfil
+9. Cerrar Sesión
 
-11.Edición de Perfil
+10. Creación de Perfil
 
-12.Eliminación de Cuenta
+11. Edición de Perfil
 
-13.Confirmación de Eliminación de Cuenta
+12. Eliminación de Cuenta
 
-14.Creación de Reclamo
+13. Confirmación de Eliminación de Cuenta
 
-15.Creación de Solicitud
+14. Creación de Reclamo
 
-16.Adjuntar Archivos Multimedia a un Reclamo
+15. Creación de Solicitud
 
-17.Adjuntar Archivos Multimedia a una Solicitud
+16. Adjuntar Archivos Multimedia a un Reclamo
 
-18.Adjuntar Documentos a un Reclamo
+17. Adjuntar Archivos Multimedia a una Solicitud
 
-19.Adjuntar Documentos a una Solicitud
+18. Adjuntar Documentos a un Reclamo
 
-20.Añadir Comentarios a un Reclamo
+19. Adjuntar Documentos a una Solicitud
 
-21.Añadir Comentarios a una Solicitud
+20. Añadir Comentarios a un Reclamo
 
-22.Cancelar un Reclamo
+21. Añadir Comentarios a una Solicitud
 
-23.Cancelar una Solicitud
+22. Cancelar un Reclamo
 
-24.Eliminar un Reclamo
+23. Cancelar una Solicitud
 
-25.Eliminar una Solicitud
+24. Eliminar un Reclamo
 
-26.Confirmación de Eliminación de un Reclamo
+25. Eliminar una Solicitud
 
-27.Confirmación de Eliminación de una Solicitud
+26. Confirmación de Eliminación de un Reclamo
 
-28.Visualizar el Estado de un Reclamo
+27. Confirmación de Eliminación de una Solicitud
 
-29.Visualizar el Estado de una Solicitud
+28. Visualizar el Estado de un Reclamo
 
-30.Asociar un Reclamo a una Solicitud
+29. Visualizar el Estado de una Solicitud
 
-31.Notificación de Cambio de Estado de un Reclamo
+30. Asociar un Reclamo a una Solicitud
 
-32.Notificación de Cambio de Estado de una Solicitud
+31. Notificación de Cambio de Estado de un Reclamo
 
-33.Lista de Reclamos
+32. Notificación de Cambio de Estado de una Solicitud
 
-34.Lista de Solicitudes
+33. Lista de Reclamos
 
-35.Filtrar Reclamos
+34. Lista de Solicitudes
 
-36.Filtrar Solicitudes
+35. Filtrar Reclamos
 
-37.Calificación de Respuesta a un Reclamo
+36. Filtrar Solicitudes
 
-38.Calificación de Respuesta a una Solicitud
+37. Calificación de Respuesta a un Reclamo
 
-39.Marcar Prioridad en un Reclamo
+38. Calificación de Respuesta a una Solicitud
 
-40.Marcar Prioridad en una Solicitud
+39. Marcar Prioridad en un Reclamo
 
-41.Inicio de Sesión como Administrador
+40. Marcar Prioridad en una Solicitud
 
-42.Generación de Reportes
+41. Inicio de Sesión como Administrador
 
-43.Visualización de Estadísticas
+42. Generación de Reportes
 
-44.Gestión de Notificaciones
+43. Visualización de Estadísticas
+
+44. Gestión de Notificaciones
