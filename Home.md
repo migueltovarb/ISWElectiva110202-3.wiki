@@ -5,7 +5,7 @@ Bienvenido a Resolution, la aplicación que revoluciona la manera en que las emp
 ¿Tu servicio presenta fallas? ¿Necesitas reportar un problema? Con Resolution, cada reclamo cuenta y cada solución llega a tiempo.
 
 
-# 👨‍💻** Creado por**
+# 👨‍💻 ** Creado por**
 
 Resolution ha sido desarrollado por Diego Ocampo y Dylan Rodriguez, un grupo de entusiastas de la tecnología comprometidos con mejorar la experiencia del usuario en la gestión de reclamos. Inspirados en la necesidad de ofrecer un canal de comunicación eficiente, diseñamos esta plataforma con la meta de hacer que cada solicitud reciba la atención que merece, sin pérdidas de tiempo ni confusiones.
 
