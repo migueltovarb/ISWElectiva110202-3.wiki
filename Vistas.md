@@ -15,4 +15,5 @@
 
 
 # **Vista de Despliegue**
-![diagrama_despliegue](https://github.com/user-attachments/assets/d04d33a3-6f43-43d4-ac91-8788e7ab5010)
+![image](https://github.com/user-attachments/assets/acbda457-36e2-464a-a403-1436a8e29399)
+
