@@ -11,7 +11,7 @@
 
 
 # **Vista Funcional**
-![diagrama_funcional](https://github.com/user-attachments/assets/bf413b09-de98-4e78-b1f5-33d5790ebbf1)
+![funcional](https://github.com/user-attachments/assets/fe5bdbda-3904-4710-be29-b456b323d75b)
 
 
 # **Vista de Despliegue**
