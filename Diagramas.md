@@ -5,7 +5,7 @@ https://www.figma.com/design/81y6PKfdBV5RcBV5HtDRJW/Untitled?node-id=0-1&p=f&t=e
 
 # **USER STORY MAPPING**
 
-https://makaklauz.storiesonboard.com/storymap/reclamos-y-solicitudes
+https://miro.com/app/board/uXjVI_XymJ0=/?share_link_id=432414950601
 
 # **DIAGRAMA DE UTILIDAD**
 
