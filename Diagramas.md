@@ -11,8 +11,6 @@ https://makaklauz.storiesonboard.com/storymap/reclamos-y-solicitudes
 
 ![Diagrama_Utilidad drawio](https://github.com/user-attachments/assets/03812041-9467-43ef-bedc-ddce1db167d5)
 
-# **PRUEBAS UNITARIAS BACKEND**
 
-![image](https://github.com/user-attachments/assets/055a50bd-ddc8-4fc5-afc2-9008e0c391cb)
 
 
