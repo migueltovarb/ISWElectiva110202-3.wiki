@@ -15,5 +15,7 @@
 
 
 # **Vista de Despliegue**
-![image](https://github.com/user-attachments/assets/acbda457-36e2-464a-a403-1436a8e29399)
+![image](https://github.com/user-attachments/assets/ebe139a5-2959-48b6-818b-b508ccb12ee0)
+
+
 
